@@ -1,0 +1,1332 @@
+{
+    "id": "1082d031-9ac4-4146-a303-a80815dcf8b4",
+    "status": "completed",
+    "details": {
+        "script_path": "/Users/sandugasburambekova/Downloads/Maulen/test_observer.py",
+        "ip": "127.0.0.1",
+        "start_time": "2026-02-27T22:31:20.999489",
+        "end_time": "2026-02-27T22:31:36.120784",
+        "observations": {
+            "metrics": {
+                "attention": 0.6333333333333333,
+                "engagement": 0.6333333333333333,
+                "picked_up_count": 1,
+                "backpack_button_presses": 0,
+                "cube_taps_total": 0,
+                "human_presence_duration_seconds": 9.5,
+                "human_face_position_samples": 19,
+                "total_duration_seconds": 15.12
+            },
+            "raw_data": {
+                "event_agnostic": [
+                    {
+                        "timestamp": "2026-02-27T22:31:21.000286",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:21.501294",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:22.006135",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:22.511300",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:23.016459",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:23.521592",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:24.024157",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:24.529295",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:25.034440",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": false
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:25.539576",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:26.044720",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": false
+                            },
+                            "human_head_position": {
+                                "human_present": false,
+                                "person_position": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "position_description": "none",
+                                "engagement_zone": 0
+                            },
+                            "emotion_recognition": {
+                                "present": false,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "attention": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:26.545274",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    539.3905029296875,
+                                    -160.1638946533203,
+                                    145.02536010742188
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Neutral": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:27.049010",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    550.9999389648438,
+                                    -130.46676635742188,
+                                    143.6768798828125
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": -0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Anger": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:27.552664",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    540.80224609375,
+                                    -117.21156311035156,
+                                    116.4387435913086
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Neutral": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:28.057837",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    537.9208374023438,
+                                    -116.0677261352539,
+                                    130.33590698242188
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Happiness": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:28.558423",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    520.62841796875,
+                                    -112.32707977294922,
+                                    130.2618865966797
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Happiness": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:29.060007",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    528.5390014648438,
+                                    -110.9613265991211,
+                                    133.33822631835938
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": -0.5,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Sadness": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:29.565083",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    536.87353515625,
+                                    -111.11072540283203,
+                                    140.3616485595703
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Neutral": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:30.070283",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    536.95654296875,
+                                    -113.1102066040039,
+                                    139.56454467773438
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": -0.5,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Sadness": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:30.573840",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    536.737060546875,
+                                    -113.28421020507812,
+                                    138.67857360839844
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": -0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Anger": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:31.076557",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    551.8890991210938,
+                                    -122.77832794189453,
+                                    143.63075256347656
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": -0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Anger": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:31.581653",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    533.494140625,
+                                    -121.80166625976562,
+                                    146.03936767578125
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": -0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Anger": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:32.086873",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    550.8462524414062,
+                                    -128.72593688964844,
+                                    142.73223876953125
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": -0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Anger": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:32.593335",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    527.17626953125,
+                                    -57.45674514770508,
+                                    136.50624084472656
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.5,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Surprise": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:33.094968",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    542.7620239257812,
+                                    -16.323823928833008,
+                                    137.4114990234375
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Neutral": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:33.600101",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    545.2731323242188,
+                                    -19.104686737060547,
+                                    137.0786590576172
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Happiness": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:34.103195",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    549.4874267578125,
+                                    -42.59513854980469,
+                                    142.5155792236328
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.8,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Happiness": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:34.607353",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    530.7922973632812,
+                                    -51.73093032836914,
+                                    142.28469848632812
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Neutral": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:35.112486",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    550.0538330078125,
+                                    -98.8736343383789,
+                                    175.082763671875
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Neutral": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:31:35.617417",
+                        "event_agnostic": {
+                            "robot_state": {
+                                "picked_up": true
+                            },
+                            "button_state": {
+                                "button_pressed": false
+                            },
+                            "human_presence_simple": {
+                                "detected": true
+                            },
+                            "human_head_position": {
+                                "human_present": true,
+                                "person_position": [
+                                    493.83026123046875,
+                                    -150.22509765625,
+                                    176.72982788085938
+                                ],
+                                "position_description": "right",
+                                "engagement_zone": 1
+                            },
+                            "emotion_recognition": {
+                                "present": true,
+                                "mood": {
+                                    "valence": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "attention": {
+                                        "value": 1.0,
+                                        "confidence": 1.0
+                                    },
+                                    "smile": {
+                                        "value": 0.0,
+                                        "confidence": 1.0
+                                    },
+                                    "facial_expressions": {
+                                        "Neutral": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    }
+                ],
+                "event_related": {
+                    "pickedUpDetected": [
+                        {
+                            "timestamp": "2026-02-27T22:31:25.258102"
+                        }
+                    ],
+                    "faceAppeared": [
+                        {
+                            "timestamp": "2026-02-27T22:31:26.457351",
+                            "face_id": 18
+                        }
+                    ],
+                    "faceDisappeared": [
+                        {
+                            "timestamp": "2026-02-27T22:31:25.117872",
+                            "face_id": 17
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

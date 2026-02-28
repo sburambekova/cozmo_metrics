@@ -1,0 +1,1243 @@
+{
+    "id": "a5e868c9-30c3-44bf-adeb-f4aa5ef0af18",
+    "status": "completed",
+    "details": {
+        "script_path": "/Users/sandugasburambekova/Downloads/Maulen/test_observer.py",
+        "ip": "127.0.0.1",
+        "start_time": "2026-02-27T22:02:04.542124",
+        "end_time": "2026-02-27T22:02:19.657974",
+        "observations": {
+            "metrics": {
+                "attention": 0.5333333333333333,
+                "engagement": 0.5333333333333333,
+                "picked_up_count": 1,
+                "backpack_button_presses": 0,
+                "cube_taps_total": 1,
+                "total_duration_seconds": 15.12
+            },
+            "raw_data": {
+                "event_agnostic": [
+                    {
+                        "timestamp": "2026-02-27T22:02:04.542827",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:05.044784",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:05.549063",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:06.053031",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:06.557346",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:07.057509",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:07.562542",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:08.067568",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:08.572616",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:09.076139",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:09.577814",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:10.080201",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:10.585261",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:11.090347",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 0.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": false,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 0.0,
+                            "engagement_zone": 0,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:11.595436",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:12.096484",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:12.596975",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:13.102082",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:13.606936",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:14.108843",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:14.613908",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:15.118965",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:15.624047",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:16.124711",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:16.629772",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:17.134915",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:17.640035",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:18.143340",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:18.647515",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    },
+                    {
+                        "timestamp": "2026-02-27T22:02:19.152591",
+                        "mood": {
+                            "valence": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "attention": {
+                                "value": 1.0,
+                                "confidence": 1.0
+                            },
+                            "smile": {
+                                "value": 0.0,
+                                "confidence": 1.0
+                            },
+                            "body_language_ease": {
+                                "value": 0.5,
+                                "confidence": 1.0
+                            },
+                            "facial_expressions": {
+                                "Neutral": 1.0
+                            },
+                            "gaze_score": 1.0
+                        },
+                        "person_perception": {
+                            "position": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "is_looking_at_robot": true,
+                            "head_angles": [
+                                0.0,
+                                0.0
+                            ],
+                            "eye_opening_degree": 1.0,
+                            "engagement_zone": 1,
+                            "shirt_color": "unknown"
+                        }
+                    }
+                ],
+                "event_related": {
+                    "pickedUpDetected": [
+                        {
+                            "timestamp": "2026-02-27T22:02:07.840197"
+                        }
+                    ],
+                    "cubeTapped": [
+                        {
+                            "timestamp": "2026-02-27T22:02:09.759572",
+                            "cube_id": 3
+                        }
+                    ],
+                    "faceAppeared": [
+                        {
+                            "timestamp": "2026-02-27T22:02:11.504085",
+                            "face_id": 5
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}
